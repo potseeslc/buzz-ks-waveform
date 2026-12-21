@@ -3,16 +3,16 @@ export const inject = ["react", "relay", "navigation"];
 const community = "kswave.communities.buzz.xyz";
 const channels = {
   "Start here": "c4b07947-49bd-4db4-bfa7-1e27521b1b90",
-  "Support": "bc9f75c8-e9b0-46d2-9ce3-7a59b1b23bb7",
+  "Support": "2daa751f-5478-459c-8453-83535d46bc60",
   "Docs": "eb31f357-4bb8-443c-9d2a-b2c999379774",
   "Releases": "583250fb-920d-4f09-a5d7-90b4c363a458",
   "General": "07ad7b0a-e0b9-4f38-8bea-fa2396636c8e",
   "Showcase": "f1ed70bd-8785-49e1-9559-ea9a87f2efab",
   "Kiosk Satellite": "7fbcc49b-2613-4068-907f-1790286b61b9",
   "Home Assistant": "b9cec11f-7711-4584-b256-ade6796273dd",
-  "Bugs": "814c2e7a-f44a-4cc3-9055-0f7bd1399c97",
-  "Ideas": "a8bd1763-ad31-4680-9827-56f0a3cdf83d",
-  "Beta testing": "d33ba3bc-4107-4010-a5f3-7d17cde3d4d6"
+  "Bugs": "030132fd-b03d-4038-aeed-8b53692a39f1",
+  "Ideas": "45c933ed-a826-42aa-8490-677bd804cb73",
+  "Beta testing": "27314461-6787-426b-a9e6-c8757774efcd"
 };
 const fixes = {
   "Flat timeline": "Turn on Enable waveforms. Try an analyzed track in Music Assistant 2.10 or later. A line is normal while analysis runs.",
