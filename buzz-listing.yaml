@@ -1,0 +1,12 @@
+tagline: Find KS Waveform Player help from the Buzz sidebar
+description: |
+  A sidebar card for the KS Waveform Player community. Open the setup guide,
+  support forums and community discussions, or pick a symptom for a quick fix.
+  The card appears only at kswave.communities.buzz.xyz.
+category: productivity
+tags: [music, support, kiosk-satellite]
+setup:
+  - title: Join KS Waveform Player
+    detail: In the Buzz community picker, join kswave.communities.buzz.xyz and switch to it.
+links:
+  docs: https://github.com/potseeslc/buzz-ks-waveform
